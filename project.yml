@@ -24,6 +24,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: studio.decemberarcade.houseweight
         INFOPLIST_KEY_CFBundleDisplayName: Beht Cleic
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: "NO"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
         SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) HOUSEWEIGHT
   HouseWeightUITests:
     type: bundle.ui-testing
