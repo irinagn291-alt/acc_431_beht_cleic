@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		198243793EE9A8E1884B22EE /* rewind.wav in Resources */ = {isa = PBXBuildFile; fileRef = AE39972E76A06EECEA5BFF62 /* rewind.wav */; };
+		25748F642CA12E38502B792A /* miss.wav in Resources */ = {isa = PBXBuildFile; fileRef = F6988ADF7CC6F71A49D09724 /* miss.wav */; };
+		4B4A2956ED3818EFA957388C /* move.wav in Resources */ = {isa = PBXBuildFile; fileRef = 27CC04B3521DBDB7B7FA6C87 /* move.wav */; };
+		58023B1FA76D95BE44F931AB /* accent.wav in Resources */ = {isa = PBXBuildFile; fileRef = 23C04E290EDCECF2888A5358 /* accent.wav */; };
+		6275C59FFFF99BB1DA559951 /* feed.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2B039B2B048F3C9F199430EB /* feed.wav */; };
+		9B47A037FC0FCC6BF81E67AC /* DeliveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D57E7F3BC33E6C5C9D75E3C /* DeliveryTests.swift */; };
+		A9FFD62F1E584A9BBE4CAE8D /* Art.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 292493E5830483A5185EF6D5 /* Art.xcassets */; };
+		C0DFC8D9B3A02F476F380EF9 /* win.wav in Resources */ = {isa = PBXBuildFile; fileRef = B0C04178904A069F3F44D30D /* win.wav */; };
+		C761689ED5DF2AC2B5F197B7 /* Ice.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BC0EED9E4E714C3EC1F7A4 /* Ice.swift */; };
+		D054821CCC7EEA9FFFE273E2 /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB7D8EEB251A1D33BF071548 /* Feedback.swift */; };
+		DAF17537912BB6FC682E7574 /* crack.wav in Resources */ = {isa = PBXBuildFile; fileRef = 95A58266C15A8AF78391A51D /* crack.wav */; };
+		F82E92682DC512A4E92A9799 /* Rink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410ADCE41212D95DFC9849F5 /* Rink.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E4FB8CE8D92CCE27573112F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D0C58EC1ADAC519B837AAAC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E086378D67F62EB0C730BB78;
+			remoteInfo = HouseWeight;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1D57E7F3BC33E6C5C9D75E3C /* DeliveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeliveryTests.swift; sourceTree = "<group>"; };
+		23924E40D3CA44B2581387AE /* HouseWeight.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HouseWeight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		23C04E290EDCECF2888A5358 /* accent.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = accent.wav; sourceTree = "<group>"; };
+		27CC04B3521DBDB7B7FA6C87 /* move.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = move.wav; sourceTree = "<group>"; };
+		292493E5830483A5185EF6D5 /* Art.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Art.xcassets; sourceTree = "<group>"; };
+		2B039B2B048F3C9F199430EB /* feed.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = feed.wav; sourceTree = "<group>"; };
+		410ADCE41212D95DFC9849F5 /* Rink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rink.swift; sourceTree = "<group>"; };
+		95A58266C15A8AF78391A51D /* crack.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = crack.wav; sourceTree = "<group>"; };
+		A1A3542D0E1C7BE7D87F4A63 /* HouseWeightUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HouseWeightUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AE39972E76A06EECEA5BFF62 /* rewind.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = rewind.wav; sourceTree = "<group>"; };
+		B0C04178904A069F3F44D30D /* win.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = win.wav; sourceTree = "<group>"; };
+		CB7D8EEB251A1D33BF071548 /* Feedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feedback.swift; sourceTree = "<group>"; };
+		E5BC0EED9E4E714C3EC1F7A4 /* Ice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ice.swift; sourceTree = "<group>"; };
+		F6988ADF7CC6F71A49D09724 /* miss.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = miss.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2A2DA6F99F31B1F215987806 /* HouseWeight */ = {
+			isa = PBXGroup;
+			children = (
+				292493E5830483A5185EF6D5 /* Art.xcassets */,
+				E5BC0EED9E4E714C3EC1F7A4 /* Ice.swift */,
+				410ADCE41212D95DFC9849F5 /* Rink.swift */,
+				D7AE731F860DF6FBAC7FC245 /* Sounds */,
+			);
+			path = HouseWeight;
+			sourceTree = "<group>";
+		};
+		5C543D5072F1F57DCF588A30 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				23924E40D3CA44B2581387AE /* HouseWeight.app */,
+				A1A3542D0E1C7BE7D87F4A63 /* HouseWeightUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8E564160E6FAE5094E197CF9 /* IceTests */ = {
+			isa = PBXGroup;
+			children = (
+				1D57E7F3BC33E6C5C9D75E3C /* DeliveryTests.swift */,
+			);
+			path = IceTests;
+			sourceTree = "<group>";
+		};
+		98AF123F5BAF0606AA2EDAAD /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CB7D8EEB251A1D33BF071548 /* Feedback.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D60CB303743AC488AF2EC460 = {
+			isa = PBXGroup;
+			children = (
+				2A2DA6F99F31B1F215987806 /* HouseWeight */,
+				8E564160E6FAE5094E197CF9 /* IceTests */,
+				98AF123F5BAF0606AA2EDAAD /* Shared */,
+				5C543D5072F1F57DCF588A30 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D7AE731F860DF6FBAC7FC245 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				23C04E290EDCECF2888A5358 /* accent.wav */,
+				95A58266C15A8AF78391A51D /* crack.wav */,
+				2B039B2B048F3C9F199430EB /* feed.wav */,
+				F6988ADF7CC6F71A49D09724 /* miss.wav */,
+				27CC04B3521DBDB7B7FA6C87 /* move.wav */,
+				AE39972E76A06EECEA5BFF62 /* rewind.wav */,
+				B0C04178904A069F3F44D30D /* win.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E086378D67F62EB0C730BB78 /* HouseWeight */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0C389713705B9A25183FE50 /* Build configuration list for PBXNativeTarget "HouseWeight" */;
+			buildPhases = (
+				56DCC8E2AC0683B7B053B307 /* Sources */,
+				26537B3F93D0A7783EA6CC1E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HouseWeight;
+			packageProductDependencies = (
+			);
+			productName = HouseWeight;
+			productReference = 23924E40D3CA44B2581387AE /* HouseWeight.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F5F0A5AA7C1604EA5AB9CC05 /* HouseWeightUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12990DAAF7F1F15B4D76D8BC /* Build configuration list for PBXNativeTarget "HouseWeightUITests" */;
+			buildPhases = (
+				3E5FD93F30E06499DDC2A7C6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2902DCF6F98570C28094733E /* PBXTargetDependency */,
+			);
+			name = HouseWeightUITests;
+			packageProductDependencies = (
+			);
+			productName = HouseWeightUITests;
+			productReference = A1A3542D0E1C7BE7D87F4A63 /* HouseWeightUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5D0C58EC1ADAC519B837AAAC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					F5F0A5AA7C1604EA5AB9CC05 = {
+						TestTargetID = E086378D67F62EB0C730BB78;
+					};
+				};
+			};
+			buildConfigurationList = 0C0422723FA5934C1432B2B4 /* Build configuration list for PBXProject "HouseWeight" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D60CB303743AC488AF2EC460;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5C543D5072F1F57DCF588A30 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E086378D67F62EB0C730BB78 /* HouseWeight */,
+				F5F0A5AA7C1604EA5AB9CC05 /* HouseWeightUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		26537B3F93D0A7783EA6CC1E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9FFD62F1E584A9BBE4CAE8D /* Art.xcassets in Resources */,
+				58023B1FA76D95BE44F931AB /* accent.wav in Resources */,
+				DAF17537912BB6FC682E7574 /* crack.wav in Resources */,
+				6275C59FFFF99BB1DA559951 /* feed.wav in Resources */,
+				25748F642CA12E38502B792A /* miss.wav in Resources */,
+				4B4A2956ED3818EFA957388C /* move.wav in Resources */,
+				198243793EE9A8E1884B22EE /* rewind.wav in Resources */,
+				C0DFC8D9B3A02F476F380EF9 /* win.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3E5FD93F30E06499DDC2A7C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B47A037FC0FCC6BF81E67AC /* DeliveryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56DCC8E2AC0683B7B053B307 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D054821CCC7EEA9FFFE273E2 /* Feedback.swift in Sources */,
+				C761689ED5DF2AC2B5F197B7 /* Ice.swift in Sources */,
+				F82E92682DC512A4E92A9799 /* Rink.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2902DCF6F98570C28094733E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E086378D67F62EB0C730BB78 /* HouseWeight */;
+			targetProxy = E4FB8CE8D92CCE27573112F9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3444CB4858E33415BF1FED4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3EC645BB081607397B5D59E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Beht Cleic";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.decemberarcade.houseweight;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HOUSEWEIGHT";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B028079511881C59F41D956C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D476B826067A932AFF050ABC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Beht Cleic";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.decemberarcade.houseweight;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HOUSEWEIGHT";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D8F65531CD797FC36AD8D03B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.decemberarcade.houseweight.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HOUSEWEIGHT";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HouseWeight;
+			};
+			name = Release;
+		};
+		FC22F309420922E97A0358B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.decemberarcade.houseweight.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HOUSEWEIGHT";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HouseWeight;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0C0422723FA5934C1432B2B4 /* Build configuration list for PBXProject "HouseWeight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B028079511881C59F41D956C /* Debug */,
+				3444CB4858E33415BF1FED4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		12990DAAF7F1F15B4D76D8BC /* Build configuration list for PBXNativeTarget "HouseWeightUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC22F309420922E97A0358B1 /* Debug */,
+				D8F65531CD797FC36AD8D03B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0C389713705B9A25183FE50 /* Build configuration list for PBXNativeTarget "HouseWeight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D476B826067A932AFF050ABC /* Debug */,
+				3EC645BB081607397B5D59E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5D0C58EC1ADAC519B837AAAC /* Project object */;
+}

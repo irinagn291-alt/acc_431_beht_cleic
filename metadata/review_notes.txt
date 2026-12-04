@@ -1,0 +1,7 @@
+Beht Cleic is a single-player curling game for iPhone and iPad running iOS or iPadOS 17.0 or later. On first launch, End 001 opens directly on a playable rink. The interface is in English.
+
+1. Adjust Line, Weight and Curl, then tap the delivery button. Hold the sweep control while the stone moves to extend its travel and reduce curl. An accessibility action also toggles sweeping.
+2. At the result, check the star rating or miss and the distance from the button in centimetres. Retry to see the previous trajectory as a dashed guide. After a campaign win, advance to the first end without a recorded win.
+3. While idle or after a result, tap the book icon to review progress, select an available end or open the Daily sheet. The daily layout is selected using the device's Gregorian date. The book also contains stone selection and toggles for Night sheet, stone sounds and haptics.
+
+Campaign results, daily wins and preferences are stored locally in UserDefaults. The app requests no system permissions and has no sign-in, network service, analytics SDK, cloud sync, Game Center or purchases. Bundled audio uses AVFAudio. Haptics use Core Haptics or UIKit where supported.

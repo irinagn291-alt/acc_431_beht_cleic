@@ -1,0 +1,1 @@
+Includes 120 single-stone campaign ends, a date-based Daily sheet, and a Club book for tracking progress and unlocks.
